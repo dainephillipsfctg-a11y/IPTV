@@ -1,0 +1,7 @@
+#EXTM3U x-tvg-url="https://iptv-org.github.io/epg/guides/co.xml"
+
+#EXTINF:-1 tvg-id="CanalCaracol.co" tvg-name="Canal Caracol HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0f/Caracol_Televisi%C3%B3n_logo_2023.png" group-title="Colombia Live",Canal Caracol HD
+https://hls.tdtcloud.xyz/hls/c1hd120226/index.m3u8?token=7cAZkWTyF99tRr2T-a3MzA&expires=1771623850
+
+#EXTINF:-1 tvg-id="CitytvBogota.co" tvg-name="CityTV HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5e/Citytv_logo.png" group-title="Colombia Live",CityTV HD
+https://hls.tdtcloud.xyz/hls/ctyhd/index.m3u8?token=fFdDE83XtNF7IK2mUjw5HA&expires=1771624646
